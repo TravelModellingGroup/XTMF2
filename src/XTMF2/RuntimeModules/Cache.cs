@@ -62,8 +62,8 @@ public sealed class Cache<T> : BaseFunction<T>, IDisposable
         {
             lock (_lock)
             {
-                _initialized = false;
                 Dispose();
+                _initialized = false;
             }
         });
         return true;
